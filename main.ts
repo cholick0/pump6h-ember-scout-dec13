@@ -52,8 +52,8 @@ const MAX_MAIN_POSITIONS = 4; // 5th slot stays free for guardrail probes
 
 // ---- exits ---------------------------------------------------------------
 const STOP_LOSS = -0.15;
-const BANK_AT = 0.22; // bank 40% here, then protect the rest
-const BANK_FRACTION = 0.4;
+const BANK_AT = 0.18; // bank 35% here, then protect the rest
+const BANK_FRACTION = 0.35;
 const TRAIL_ARM = 0.6; // after +60% peak, trail 25% below the peak value
 const TRAIL_GAP = 0.25;
 const BLOWOFF_ARM = 2.5; // after +250% peak, trail wider: let it run
