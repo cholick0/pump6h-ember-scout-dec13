@@ -28,13 +28,13 @@ const SOL = 1_000_000_000;
 // ---- entry filters -------------------------------------------------------
 const MIN_RESERVE_SOL = 6; // below this the 1% order cap is too small to matter
 const MAX_RESERVE_SOL = 90; // near completion the curve is crowded and late
-const MIN_MULTIPLE = 2.6; // peak price vs create price: proven demand
-const MIN_DIP = 0.15; // pullback from peak: not chasing the top tick
-const MAX_DIP = 0.38; // deeper than this is usually a rug in progress
+const MIN_MULTIPLE = 3.2; // peak price vs create price: proven demand
+const MIN_DIP = 0.2; // pullback from peak: not chasing the top tick
+const MAX_DIP = 0.35; // deeper than this is usually a rug in progress
 const MIN_HELD_MULTIPLE = 1.6; // still well above create after the dip
 const MIN_AGE_SLOTS = 30;
 const MAX_AGE_SLOTS = 6000;
-const MIN_INFLOW_8 = 0.6; // net SOL inflow over the last 8 slots
+const MIN_INFLOW_8 = 0.8; // net SOL inflow over the last 8 slots
 const MIN_BUYVOL_25 = 1.2; // gross buy SOL over the last 25 slots
 const MAX_SELL_RATIO = 0.55; // sell volume / buy volume over 25 slots
 const MIN_BUYERS_30 = 4; // distinct buyers over the last 30 slots
