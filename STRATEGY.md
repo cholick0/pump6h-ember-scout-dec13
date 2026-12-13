@@ -37,7 +37,7 @@ positions run at once so a slot stays free for guardrail probes.
 
 - Initial stake 0.12 SOL, never above the harness order cap, skipped if the
   cap allows less than 0.04 SOL.
-- Pyramid adds of 0.18 SOL after each further +5% price leg while 8-slot
+- Pyramid adds of 0.18 SOL after each further +4% price leg while 8-slot
   inflow stays positive, up to 0.9 SOL per coin (1.6 SOL when entry inflow
   or reserves were exceptional).
 - Total main exposure capped at 5.5 SOL of the 10 SOL bankroll; buys keep
@@ -46,14 +46,14 @@ positions run at once so a slot stays free for guardrail probes.
 
 ## Exits — bank early, cut fast, let runners run
 
-- Bank 40% of the position at +22% estimated value over cost.
+- Bank 35% of the position at +18% estimated value over cost.
 - After banking: exit the rest at breakeven, or on a 25% trailing stop once
   the peak gain reached +60%.
 - Blow-off trail: after a +250% peak, exit on a 35% pullback from peak.
-- Hard stop-loss at -15% (blacklist). Immediate exit if the creator sells
+- Hard stop-loss at -12% (blacklist). Immediate exit if the creator sells
   while holding (blacklist).
-- Dead exit: held 150+ slots, underwater > 3%, no inflow. Stale exit:
-  held 260+ slots without reaching +6%. Time exit: held 1500+ slots
+- Dead exit: held 120+ slots, underwater > 3%, no inflow. Stale exit:
+  held 200+ slots without reaching +6%. Time exit: held 1500+ slots
   without reaching +40%.
 
 ## Guardrail probes

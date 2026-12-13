@@ -19,8 +19,8 @@ still drawing fresh net buy inflow from at least four distinct wallets with
 no single wallet dominating the bid and the creator not selling. Entries
 start small (0.12 SOL, always inside the harness 1%-of-reserve order cap)
 and pyramid in 0.18 SOL steps only while price and inflow keep confirming,
-up to a per-coin stake cap. Exits bank 40% at +22%, then protect the rest
-with breakeven and trailing stops; a -15% stop-loss, a creator-sell exit,
+up to a per-coin stake cap. Exits bank 35% at +18%, then protect the rest
+with breakeven and trailing stops; a -12% stop-loss, a creator-sell exit,
 and dead/stale/time exits free slots quickly. Paced 0.02 SOL probe round
 trips on liquid curves bank the 20-coin guardrail early. See
 [STRATEGY.md](STRATEGY.md) for the full rule set.
