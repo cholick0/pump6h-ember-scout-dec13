@@ -41,17 +41,17 @@ const MIN_BUYERS_30 = 4; // distinct buyers over the last 30 slots
 const MAX_TOP_BUYER = 0.65; // one wallet must not be the whole bid
 
 // ---- sizing --------------------------------------------------------------
-const INITIAL_STAKE_SOL = 0.15;
+const INITIAL_STAKE_SOL = 0.12;
 const MIN_ENTRY_SOL = 0.04;
-const ADD_STAKE_SOL = 0.2;
+const ADD_STAKE_SOL = 0.18;
 const ADD_STEP = 0.05; // pyramid after each +5% leg with inflow confirming
-const STAKE_CAP_SOL = 1.0;
+const STAKE_CAP_SOL = 0.9;
 const SURGE_CAP_SOL = 1.6; // exceptional inflow or deep reserves
 const MAX_EXPOSURE_SOL = 5.5;
 const MAX_MAIN_POSITIONS = 4; // 5th slot stays free for guardrail probes
 
 // ---- exits ---------------------------------------------------------------
-const STOP_LOSS = -0.15;
+const STOP_LOSS = -0.12;
 const BANK_AT = 0.18; // bank 35% here, then protect the rest
 const BANK_FRACTION = 0.35;
 const TRAIL_ARM = 0.6; // after +60% peak, trail 25% below the peak value
